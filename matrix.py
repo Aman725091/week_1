@@ -1,0 +1,16 @@
+import numpy as np
+# matrix=np.array([[1,23],[23,45]])
+# print(matrix)
+a1_zeros=np.zeros((3,3))
+a2_ones=np.ones((2,2))
+a3_full=np.full((2,3),9)
+a4_rang=np.arange(0,10,2)
+a5_random=np.random.rand(2,3)
+arr_linspace=np.linspace(0,1,5)
+
+print(a1_zeros)
+print(a2_ones)
+print(a3_full)
+print(a4_rang)
+print(a5_random)
+print(arr_linspace)

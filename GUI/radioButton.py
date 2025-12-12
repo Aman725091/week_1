@@ -1,0 +1,47 @@
+import tkinter as tk
+w=tk.Tk()
+w.title('Calculator')
+w.geometry('800x400')
+def add():
+res = float(E1.get()) + float(E2.get())
+l3.config(text=res)
+def sub():
+res = float(E1.get()) - float(E2.get())
+l3.config(text=res)
+def div():
+res = float(E1.get()) / float(E2.get())
+l3.config(text=res)
+def mul():
+res = float(E1.get()) * float(E2.get())
+l3.config(text=res)
+def close():
+w.destroy()
+
+def reset():
+E1.delete(0,tk.END)
+E2.delete(0,tk.END)
+l1 = tk.Label(w,text="Input 1st No")
+l2 = tk.Label(w,text="Input 2nd No")
+l3 = tk.Label(w,text="Result",font=('Arial','12','bold'))
+E1 = tk.Entry(w,bd =2)
+E1.insert(0, 0) # (indexno, string)
+E2 = tk.Entry(w,bd =2)
+E2.insert(1, 0)
+B1=tk.Button(w,text="+", command=add,width=5,font=('bold'))
+B2=tk.Button(w,text="-", command=sub,width=5,font=('bold'))
+B3=tk.Button(w,text="/", command=div,width=5,font=('bold'))
+B4=tk.Button(w,text="X", command=mul,width=5,font=('bold'))
+B5=tk.Button(w,text="Reset", command=reset,width=5,font=('bold'))
+B6=tk.Button(w,text="Exit", command=close,width=5,font=('bold'))
+l1.place(x=70, y=70)
+l2.place(x=70, y=100)
+l3.place(x=400, y=70)
+E1.place(x=200, y=70)
+E2.place(x=200, y=100)
+B1.place(x=100, y=150)
+B2.place(x=200, y=150)
+B3.place(x=300, y=150)
+B4.place(x=400, y=150)
+B5.place(x=500, y=150)
+B6.place(x=600, y=150)
+w.mainloop()
